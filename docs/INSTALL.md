@@ -1,5 +1,7 @@
 # Installing Origami Reader
 
+What Origami does, with voice samples and a reader you can try in your browser: [origamireader.com](https://origamireader.com).
+
 ## Before you start
 
 - Windows 10 or 11, 64-bit.

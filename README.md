@@ -4,7 +4,7 @@
 
 <p align="center">A free reading app for Windows, in public beta. Read books and documents, listen to them with voices that run on your computer, take notes and study in Work mode, and make audiobooks in Studio. Everything runs on your computer.</p>
 
-<p align="center"><a href="../../releases/latest"><b>Download the latest beta</b></a> · <a href="docs/INSTALL.md">How to install</a> · <a href="../../issues/new/choose">Report a problem or share an idea</a></p>
+<p align="center"><a href="https://origamireader.com"><b>origamireader.com</b></a> · <a href="../../releases/latest"><b>Download the latest beta</b></a> · <a href="docs/INSTALL.md">How to install</a> · <a href="../../issues/new/choose">Report a problem or share an idea</a></p>
 
 ---
 
@@ -92,7 +92,7 @@ Origami is free and complete for everyone. If you would like to support its deve
 
 Origami Reader is in beta: features may still change and errors can happen, so keep your own copies of books and exports you care about.
 
-Download it only from this page's **[Releases](../../releases/latest)**: copies from anywhere else may have been modified. Please do not re-upload it; link to this page instead.
+Download it only from this page's **[Releases](../../releases/latest)** (the official site, [origamireader.com](https://origamireader.com), links here): copies from anywhere else may have been modified. Please do not re-upload it; link to this page instead.
 
 ## Licenses
 
